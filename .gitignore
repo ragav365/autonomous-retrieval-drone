@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Env / secrets
+.env
+*.key
+config_local.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media working files
+*.mov
+*.mp4.orig
+
+# CAD backups
+*.bak
+~$*
